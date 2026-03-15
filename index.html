@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vestido Boho Chic Elegante</title>
+<style>
+:root {
+  --bg-start: #1a1f3f;
+  --bg-end: #4a3f78;
+  --card-bg: rgba(255, 255, 255, 0.12);
+  --text-color: #f9f8ff;
+  --accent: #f7a72f;
+  --accent-2: #ff5f77;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-color);
+  background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.container {
+  width: min(100%, 980px);
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 32px;
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+  padding: 32px;
+}
+
+.product-info {
+  text-align: left;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: white;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: clamp(1.9rem, 2.6vw, 2.6rem);
+  line-height: 1.2;
+}
+
+p {
+  color: #e6e1ff;
+  font-size: 1.05rem;
+  margin: 0 0 26px;
+  max-width: 560px;
+  line-height: 1.5;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.price strong {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--accent);
+}
+
+.price span {
+  color: #d8ceff;
+  font-size: 1.15rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 12px 24px rgba(255, 95, 119, 0.38);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 14px 28px rgba(255, 95, 119, 0.48);
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.16);
+  color: #f3efff;
+  box-shadow: 0 10px 20px rgba(4, 7, 31, 0.32);
+}
+
+.image-holder {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.image-holder::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(140deg, rgba(255, 95, 119, 0.2), rgba(247, 167, 47, 0.12));
+  mix-blend-mode: screen;
+}
+
+.image-holder img {
+  width: 100%;
+  display: block;
+  max-height: 520px;
+  object-fit: cover;
+  transform: scale(1.03);
+  transition: transform 0.6s ease;
+}
+
+.image-holder:hover img {
+  transform: scale(1.08);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.87rem;
+}
+
+.feature b {
+  color: var(--accent);
+}
+
+@media (max-width: 840px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .image-holder {
+    order: -1;
+  }
+}
+</style>
+</head>
+<body>
+<main class="container" role="main">
+  <section class="product-info">
+    <div class="badge">Lançamento</div>
+    <h1>Vestido Boho Chic Elegante</h1>
+    <p>Confortável, elegante e perfeito para qualquer ocasião, com caimento fluido e acabamento premium para quem busca estilo sem abrir mão do conforto.</p>
+    <div class="price"><span>R$</span><strong>89,90</strong><span>à vista</span></div>
+    <div class="actions">
+      <button>Comprar Agora</button>
+      <button class="secondary">Comprar em 3x sem juros</button>
+    </div>
+    <div class="features">
+      <div class="feature"><b>✔</b> Tecido respirável</div>
+      <div class="feature"><b>✔</b> Ajuste perfeito</div>
+      <div class="feature"><b>✔</b> Entrega rápida</div>
+      <div class="feature"><b>✔</b> Devolução grátis</div>
+    </div>
+  </section>
+  <figure class="image-holder">
+    <img src="vestido.png" alt="Vestido Boho Chic Elegante">
+  </figure>
+</main>
+</body>
+</html>
